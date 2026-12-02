@@ -1,0 +1,22 @@
+{
+  "name": "cybersentinel-blacksite-zero",
+  "version": "1.0.0",
+  "description": "CyberSentinel // Blacksite Zero — Elite Cybersecurity Intelligence Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/test_suite.js",
+    "audit": "node test/audit_all.js"
+  },
+  "keywords": [
+    "cybersecurity",
+    "threat-intelligence",
+    "blacksite-zero",
+    "soc-platform",
+    "honeypot",
+    "ml-security"
+  ],
+  "author": "CyberSentinel Core Team",
+  "license": "UNLICENSED",
+  "private": true
+}
